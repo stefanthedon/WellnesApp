@@ -77,10 +77,10 @@ fun AuthScreen(
             modifier = Modifier.fillMaxWidth()
         )
 
-        if (uiState.error != null) {
+        uiState.error?.let { error ->
             Spacer(modifier = Modifier.height(16.dp))
             Text(
-                text = uiState.error,
+                text = error,
                 color = MaterialTheme.colorScheme.error,
                 textAlign = TextAlign.Center
             )

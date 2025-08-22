@@ -5,11 +5,11 @@ plugins {
 }
 
 android {
-    namespace = "com.yourname.wellnessapp"
+    namespace = "com.example.wellnessapp"
     compileSdk = 34
 
     defaultConfig {
-        applicationId = "com.yourname.wellnessapp"
+        applicationId = "com.example.wellnessapp"
         minSdk = 24
         targetSdk = 34
         versionCode = 1
@@ -65,6 +65,7 @@ dependencies {
 
     // Coroutines
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.7.3")
+    implementation(libs.androidx.core.splashscreen)
 
     // Testing
     testImplementation("junit:junit:4.13.2")

@@ -1,6 +1,6 @@
-package com.yourname.wellnessapp.data.repository
+package com.example.wellnessapp.data.repository
 
-import com.yourname.wellnessapp.domain.model.User
+import com.example.wellnessapp.domain.model.User
 import kotlinx.coroutines.delay
 
 interface AuthRepository {

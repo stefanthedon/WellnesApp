@@ -1,7 +1,7 @@
-package com.yourname.wellnessapp.data.repository
+package com.example.wellnessapp.data.repository
 
-import com.yourname.wellnessapp.domain.model.Appointment
-import com.yourname.wellnessapp.domain.model.TimeSlot
+import com.example.wellnessapp.domain.model.Appointment
+import com.example.wellnessapp.domain.model.TimeSlot
 import kotlinx.coroutines.delay
 
 interface AppointmentRepository {

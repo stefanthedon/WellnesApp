@@ -40,11 +40,11 @@ class AppointmentViewModel(
                 type = type
             )
 
-            BookAppointmentUseCase(appointment)
+            bookAppointmentUseCase(appointment)
                 .onSuccess {
                     _uiState.value = _uiState.value.copy(
-                        isBooking = true,
-                        bookingSuccess = false,
+                        isBooking = false,
+                        bookingSuccess = true
                     )
                 }
                 .onFailure { exception ->
