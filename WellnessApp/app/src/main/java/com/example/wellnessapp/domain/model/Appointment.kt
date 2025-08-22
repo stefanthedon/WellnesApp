@@ -1,4 +1,4 @@
-package com.yourname.wellnessapp.domain.model
+package com.example.wellnessapp.domain.model
 
 data class Appointment(
     val id: String = java.util.UUID.randomUUID().toString(),

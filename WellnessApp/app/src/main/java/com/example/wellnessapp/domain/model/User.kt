@@ -1,4 +1,4 @@
-package com.yourname.wellnessapp.domain.model
+package com.example.wellnessapp.domain.model
 
 data class User(
     val id: String,
